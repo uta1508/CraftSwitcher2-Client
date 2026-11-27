@@ -4,10 +4,13 @@
 ## 起動
 `Node.js v20.x`を推奨します
 
-- **Install:** `npm i` or `yarn install`
-- **Start:** `npm run dev` or `yarn dev`
-- **Build:** `npm run build` or `yarn build`
-- 初期設定では`http://localhost:3039`に起動されます
+- **Install:** `yarn install --frozen-lockfile`（npmを使う場合は `npm ci`）
+- **Start:** `npm run dev` または `yarn dev`
+- **Build:** `npm run build` または `yarn build`
+
+Backendを起動してから [http://127.0.0.1:3039](http://127.0.0.1:3039) を開きます。Viteが `/api` のHTTPリクエストと `/api/ws` のWebSocketを `http://127.0.0.1:8080` に転送します。Backendの接続先を変える場合は `.env.local` に `BACKEND_PROXY_TARGET` を設定します。既定の開発・プレビューサーバーはループバックで待ち受けます。
+
+ビルド済みClientは既定で同じオリジンの `/api` を使います。別オリジンにAPIを配置する場合は、ビルド時に `VITE_BACKEND_URL` を設定し、配信側でCookie付きの通信に対応するオリジン設定を行います。
 
 ## 開発中
 **ダッシュボード**

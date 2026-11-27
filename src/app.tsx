@@ -6,6 +6,7 @@ import {RouterProvider} from "react-router-dom";
 
 import { router } from 'src/routes/sections';
 
+import { BACKEND_URL } from 'src/config-global';
 import { ThemeProvider } from 'src/theme/theme-provider';
 
 import { SonnerToaster } from 'src/components/toaster/toaster';
@@ -13,7 +14,7 @@ import { SonnerToaster } from 'src/components/toaster/toaster';
 // ----------------------------------------------------------------------
 
 export default function App() {
-  axios.defaults.baseURL = import.meta.env.VITE_BACKEND_URL;
+  axios.defaults.baseURL = BACKEND_URL;
   axios.defaults.headers.post['content-type'] = 'application/x-www-form-urlencoded';
   axios.defaults.withCredentials = true;
 

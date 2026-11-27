@@ -1,5 +1,7 @@
 import humps from 'humps';
 
+import { BACKEND_URL } from 'src/config-global';
+
 import {
   Performance,
   FileTaskEvent,
@@ -24,7 +26,7 @@ import type {
 
 // ----------------------------------------------------------------------
 
-const websocketUrl = `${import.meta.env.VITE_BACKEND_URL}/ws`;
+const websocketUrl = `${BACKEND_URL}/ws`;
 
 export class WebSocketClient {
   private ws: WebSocket;
