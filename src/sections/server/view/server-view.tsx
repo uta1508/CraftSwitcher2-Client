@@ -21,6 +21,7 @@ import { Scrollbar } from 'src/components/scrollbar';
 import { emptyRows } from '../utils';
 import { TableNoData } from '../table-no-data';
 import { TableLoading } from '../table-loading';
+import { RemoteServers } from '../remote-servers';
 import { ServerTableRow } from '../server-table-row';
 import { TableEmptyRows } from '../table-empty-rows';
 import { ServerTableHead } from '../server-table-head';
@@ -119,6 +120,7 @@ export function ServerView() {
           </TableContainer>
         </Scrollbar>
       </Card>
+      <RemoteServers />
     </DashboardContent>
   );
 }
